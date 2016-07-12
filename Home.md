@@ -11,17 +11,17 @@ If you write your own plugin, module, or article, add it in here! Please maintai
 
 ## Plugins
 
-Name & Description | Downloads
------------------- | ---------
-[`slate-auto-replace-text`](https://github.com/ianstormtaylor/slate-auto-replace-text) automatically replaces a string of text with another when typed. | ![](https://img.shields.io/npm/dm/slate-auto-replace-text.svg) 
+Name & Description
+------------------
+[`slate-auto-replace-text`](https://github.com/ianstormtaylor/slate-auto-replace-text) automatically replaces a string of text with another when typed.
 
 
 ## Serializers
 
-Name & Description | Downloads
------------------- | ---------
-[`slate-html`](https://github.com/ianstormtaylor/slate-html) is a customizable HTML serializer. | ![](https://img.shields.io/npm/dm/slate-auto-replace-text.svg)
-[`slate-paste-html`](https://github.com/ianstormtaylor/slate-paste) is an HTML serializer for pasting content from other websites with high accuracy. | ![](https://img.shields.io/npm/dm/slate-auto-replace-text.svg)
+Name & Description
+------------------
+[`slate-html`](https://github.com/ianstormtaylor/slate-html) is a customizable HTML serializer.
+[`slate-paste-html`](https://github.com/ianstormtaylor/slate-paste) is an HTML serializer for pasting content from other websites with high accuracy.
 
 
 ## Utils
