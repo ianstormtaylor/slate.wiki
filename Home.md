@@ -17,7 +17,7 @@ If you write your own plugin, module, or article, add it in here! Please maintai
 ## Serializers
 
 - [`slate-html`](https://github.com/ianstormtaylor/slate-html) is a customizable HTML serializer.
-- [`slate-paste-html`](https://github.com/ianstormtaylor/slate-paste) is an HTML serializer for pasting content from other websites with high accuracy.
+- [`slate-paste-html`](https://github.com/ianstormtaylor/slate-paste) is an HTML serializer for pasted content from other websites.
 
 
 ## Utils
