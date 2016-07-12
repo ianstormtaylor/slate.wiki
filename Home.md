@@ -11,17 +11,13 @@ If you write your own plugin, module, or article, add it in here! Please maintai
 
 ## Plugins
 
-Name & Description
-------------------
-[`slate-auto-replace-text`](https://github.com/ianstormtaylor/slate-auto-replace-text) automatically replaces a string of text with another when typed.
+- [`slate-auto-replace-text`](https://github.com/ianstormtaylor/slate-auto-replace-text) automatically replaces a string of text with another when typed.
 
 
 ## Serializers
 
-Name & Description
-------------------
-[`slate-html`](https://github.com/ianstormtaylor/slate-html) is a customizable HTML serializer.
-[`slate-paste-html`](https://github.com/ianstormtaylor/slate-paste) is an HTML serializer for pasting content from other websites with high accuracy.
+- [`slate-html`](https://github.com/ianstormtaylor/slate-html) is a customizable HTML serializer.
+- [`slate-paste-html`](https://github.com/ianstormtaylor/slate-paste) is an HTML serializer for pasting content from other websites with high accuracy.
 
 
 ## Utils
