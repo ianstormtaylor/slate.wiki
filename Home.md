@@ -1,9 +1,11 @@
 
-Here's a list of known plugins for Slate. If you write your own plugin, add it in here!
+Here's a list of known plugins for Slate.
 
 - [Plugins](#plugins)
 - [Serializers](#serializers)
 - [Utils](#utils)
+
+If you write your own plugin, add it in here! Please maintain the lists formatting and keep entries in alphabetical order.
 
 
 ## Plugins
