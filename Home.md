@@ -1,5 +1,5 @@
 
-Here's a list of Slate resources. If you write your own add it in here! Please maintain the list's formatting and keep entries in alphabetical order.
+Here's a list of Slate resources. If you write your own add it in here!
 
 
 ## Plugins
