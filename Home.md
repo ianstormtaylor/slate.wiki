@@ -1,12 +1,5 @@
 
-Here's a list of Slate resources.
-
-- [Plugins](#plugins)
-- [Serializers](#serializers)
-- [Utils](#utils)
-- [Articles](#articles)
-
-If you write your own plugin, module, or article, add it in here! Please maintain the list's formatting and keep entries in alphabetical order.
+Here's a list of Slate resources. If you write your own add it in here! Please maintain the list's formatting and keep entries in alphabetical order.
 
 
 ## Plugins
@@ -23,12 +16,3 @@ If you write your own plugin, module, or article, add it in here! Please maintai
 - [`slate-html`](https://github.com/ianstormtaylor/slate-html) is a customizable HTML serializer.
 - [`slate-paste-html`](https://github.com/ianstormtaylor/slate-paste) is an HTML serializer for pasted content from other websites.
 
-
-## Utils
-
-_There are no utils listed yet. Add one you've written!_
-
-
-## Articles
-
-_There are no articles listed yet. Add one you've written!_
