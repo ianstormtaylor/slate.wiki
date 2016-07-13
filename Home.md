@@ -13,6 +13,6 @@ Here's a list of Slate resources. If you write your own add it in here!
 
 ## Serializers
 
-- [`slate-html`](https://github.com/ianstormtaylor/slate-html) is a customizable HTML serializer.
-- [`slate-paste-html`](https://github.com/ianstormtaylor/slate-paste) is an HTML serializer for pasted content from other websites.
+- [`Raw`](https://github.com/ianstormtaylor/slate/tree/master/lib/serializers) is the default serializer that ships in core.
+- [`slate-html`](https://github.com/ianstormtaylor/slate/tree/master/lib/serializers) is a customizable HTML serializer. (Currently still in core.)
 
